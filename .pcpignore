@@ -6,6 +6,7 @@
 bin/
 build/
 dist/
+.wordpress-org/
 docs/
 node_modules/
 tests/
