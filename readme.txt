@@ -103,6 +103,15 @@ Yes. Copy a file from the plugin `templates/` folder to `your-theme/poczta-polsk
 
 Settings, the pickup point copy and scheduled tasks are always deleted. Shipments, buffers and the audit log are kept unless you enable "Delete all data on uninstall" on the **Logs and data** tab, because tracking numbers belong to the order history.
 
+== Screenshots ==
+
+1. Poczta Polska shipping methods at checkout.
+2. Choosing a pickup point or a parcel locker on the official Poczta Polska map.
+3. The shipment box on the order screen: service, format, parcels, weight and status.
+4. Tracking numbers and shipment status in the orders list.
+5. Buffers: sent envelopes and ordering a courier pickup.
+6. Settings: separate Elektroniczny Nadawca credentials for the test and the production environment.
+
 == External services ==
 
 This plugin connects to two services of Poczta Polska S.A. Both are needed for its main features.
