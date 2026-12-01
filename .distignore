@@ -33,6 +33,7 @@
 /OPZ.md
 /credentials.md
 /_internal
+/.wordpress-org
 *.zip
 .DS_Store
 Thumbs.db

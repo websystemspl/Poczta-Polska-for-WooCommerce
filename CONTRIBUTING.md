@@ -32,6 +32,16 @@ Przed wydaniem dodatkowo Plugin Check (PCP) w WordPressie z wtyczką oraz testy 
 
 Testy na koncie testowym EN wykonujemy tylko na karcie testowej. Nie tworzymy buforów ani przesyłek na kartach używanych produkcyjnie.
 
+## Wydanie na WordPress.org
+
+Wtyczka jest w katalogu https://wordpress.org/plugins/poczta-polska-for-woocommerce/ (SVN `https://plugins.svn.wordpress.org/poczta-polska-for-woocommerce`). Właścicielem jest konto Poczty Polskiej, wgrywamy z konta `websystems2006` (committer, wymagane 2FA i osobne hasło SVN z profilu WordPress.org).
+
+1. Po scaleniu wydania: `composer build:wporg` i Plugin Check na rozpakowanej paczce (0 błędów, 0 ostrzeżeń).
+2. W kopii roboczej SVN podmienić `trunk/` zawartością paczki (`svn add` nowych plików, `svn rm` usuniętych).
+3. `svn cp trunk tags/X.Y.Z`, potem `svn commit` z kontem `websystems2006`.
+
+Ikona i baner katalogu leżą w `.wordpress-org/` (poza paczkami ZIP), w SVN w `assets/`. Skrypt `.wordpress-org/generate-assets.py` odtwarza je od nowa.
+
 ## Kod
 
 - Standardy kodowania WordPress (PHPCS) i bezpieczeństwo: nonce i uprawnienia przy każdej akcji, sanitizacja wejścia, escaping wyjścia, `$wpdb->prepare()`.
