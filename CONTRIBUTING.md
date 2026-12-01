@@ -40,7 +40,9 @@ Wtyczka jest w katalogu https://wordpress.org/plugins/poczta-polska-for-woocomme
 2. W kopii roboczej SVN podmienić `trunk/` zawartością paczki (`svn add` nowych plików, `svn rm` usuniętych).
 3. `svn cp trunk tags/X.Y.Z`, potem `svn commit` z kontem `websystems2006`.
 
-Ikona i baner katalogu leżą w `.wordpress-org/` (poza paczkami ZIP), w SVN w `assets/`. Skrypt `.wordpress-org/generate-assets.py` odtwarza je od nowa.
+Ikona, baner i zrzuty ekranu (`screenshot-N.png`, podpisy w sekcji `== Screenshots ==` w `readme.txt`) leżą w `.wordpress-org/` (poza paczkami ZIP), w SVN w `assets/`. Skrypt `.wordpress-org/generate-assets.py` odtwarza ikonę i baner. Zrzuty robimy na sklepie demo po angielsku, bez danych osobowych i prawdziwych loginów.
+
+Zmianę samego `readme.txt` (bez kodu) można wgrać bez nowej wersji: ten sam plik do `trunk/` i do `tags/<Stable tag>/`.
 
 ## Kod
 
